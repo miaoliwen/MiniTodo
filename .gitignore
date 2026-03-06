@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+installer/MiniTodo.exe
+
